@@ -1,0 +1,9 @@
+{
+  "name": "GlobalBiz Connect",
+  "description": "A secure B2B marketplace for verified small-scale entrepreneurs, focusing on international trade, sustainability, and trust-based business networking.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation",
+    "microphone"
+  ]
+}
